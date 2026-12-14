@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/corsWhitelistOrigins/Dec10_Cors.corsWhitelistOrigin-meta.xml",
-    "label" : "CorsWhitelistOrigin:Dec10_Cors"
-  } ],
-  "sourceBranch" : "dev1"
-}

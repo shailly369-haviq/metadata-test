@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/objects/Account/compactLayouts/Dec11_Account_Compact.compactLayout-meta.xml",
-    "label" : "CompactLayout:Account.Dec11_Account_Compact"
-  } ],
-  "sourceBranch" : "dev1"
-}

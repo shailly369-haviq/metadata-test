@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/testSuites/Dec10_Verify_Suite.testSuite-meta.xml",
-    "label" : "ApexTestSuite:Dec10_Verify_Suite"
-  } ],
-  "sourceBranch" : "dev1"
-}

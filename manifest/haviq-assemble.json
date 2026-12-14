@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/entitlementTemplates/Dec18_Entitlement_Template.entitlementTemplate-meta.xml",
+    "label" : "EntitlementTemplate:Dec18_Entitlement_Template"
+  } ],
+  "sourceBranch" : "dev1"
+}

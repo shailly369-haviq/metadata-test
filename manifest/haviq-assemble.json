@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/objects/Opportunity/businessProcesses/Dec11_Sales_Process.businessProcess-meta.xml",
-    "label" : "BusinessProcess:Opportunity.Dec11_Sales_Process"
-  } ],
-  "sourceBranch" : "dev1"
-}

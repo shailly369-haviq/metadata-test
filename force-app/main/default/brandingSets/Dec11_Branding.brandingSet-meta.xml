@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BrandingSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brandingSetProperty>
+        <propertyName>primaryColor</propertyName>
+        <propertyValue>#1B5297</propertyValue>
+    </brandingSetProperty>
+    <brandingSetProperty>
+        <propertyName>accentColor</propertyName>
+        <propertyValue>#F2994A</propertyValue>
+    </brandingSetProperty>
+    <description>Dec 11 demo branding set.</description>
+    <masterLabel>Dec11 Branding</masterLabel>
+</BrandingSet>

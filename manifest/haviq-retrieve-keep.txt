@@ -1,3 +1,0 @@
-force-app/main/default/homePageComponents
-force-app/main/default/letterhead
-force-app/main/default/objects/Account/fieldSets

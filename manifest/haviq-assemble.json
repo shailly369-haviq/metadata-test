@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/authproviders/Dec11_OpenID.authprovider-meta.xml",
-    "label" : "AuthProvider:Dec11_OpenID"
-  } ],
-  "sourceBranch" : "dev1"
-}

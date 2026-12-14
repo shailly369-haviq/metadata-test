@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/delegateGroups/Dec13_Delegate_Group.delegateGroup-meta.xml",
+    "label" : "DelegateGroup:Dec13_Delegate_Group"
+  } ],
+  "sourceBranch" : "dev1"
+}

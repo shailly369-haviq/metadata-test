@@ -1,0 +1,19 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/homePageComponents/Dec19_Home_Component.homePageComponent-meta.xml",
+    "label" : "HomePageComponent:Dec19_Home_Component"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/letterhead/Dec19_Letterhead.letter-meta.xml",
+    "label" : "Letterhead:Dec19_Letterhead"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Account/fieldSets/Dec19_Field_Set.fieldSet-meta.xml",
+    "label" : "FieldSet:Account.Dec19_Field_Set"
+  } ],
+  "sourceBranch" : "dev1"
+}

@@ -5,6 +5,10 @@
         <active>false</active>
     </escalationRule>
     <escalationRule>
+        <fullName>Dec15_Escalation_Rule</fullName>
+        <active>false</active>
+    </escalationRule>
+    <escalationRule>
         <fullName>Standard</fullName>
         <active>true</active>
         <ruleEntry>

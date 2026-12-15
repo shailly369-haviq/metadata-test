@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000SFcWIAA1",
+ "components": [
+  {
+   "type": "AssignmentRules",
+   "fullName": "Case",
+   "lastModifiedDate": "2026-12-15T13:56:47.828Z",
+   "files": [
+    "assignmentRules/Case.assignmentRules-meta.xml"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/escalationRules/Case.escalationRules-meta.xml",
+    "label" : "EscalationRules:Case"
+  } ],
+  "sourceBranch" : "dev1"
+}

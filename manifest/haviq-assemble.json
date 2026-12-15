@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/duplicateRules/Account.Dec15_Duplicate_Rule.duplicateRule-meta.xml",
+    "label" : "DuplicateRule:Account.Dec15_Duplicate_Rule"
+  } ],
+  "sourceBranch" : "dev1"
+}

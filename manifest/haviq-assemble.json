@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/email/unfiled$public/Dec15_Test_Email_Template.email-meta.xml" ],
+    "primary" : "force-app/main/default/email/unfiled$public/Dec15_Test_Email_Template.email",
+    "label" : "EmailTemplate:unfiled$public/Dec15_Test_Email_Template"
+  } ],
+  "sourceBranch" : "dev1"
+}

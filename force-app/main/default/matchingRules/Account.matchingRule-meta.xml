@@ -10,4 +10,15 @@
         </matchingRuleItems>
         <ruleStatus>Inactive</ruleStatus>
     </matchingRules>
+    <matchingRules>
+        <fullName>Dec15_Matching_Rule</fullName>
+        <description>Dec15 metadata comparison test</description>
+        <label>Dec15_Matching_Rule</label>
+        <matchingRuleItems>
+            <blankValueBehavior>NullNotAllowed</blankValueBehavior>
+            <fieldName>Name</fieldName>
+            <matchingMethod>Exact</matchingMethod>
+        </matchingRuleItems>
+        <ruleStatus>Inactive</ruleStatus>
+    </matchingRules>
 </MatchingRules>

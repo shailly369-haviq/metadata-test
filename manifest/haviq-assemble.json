@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/matchingRules/Account.matchingRule-meta.xml",
-    "label" : "MatchingRules:Account"
-  } ],
-  "sourceBranch" : "dev1"
-}

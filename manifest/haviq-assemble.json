@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/dataSources/Dec15_Test_External_Data_Source.dataSource-meta.xml",
+    "label" : "ExternalDataSource:Dec15_Test_External_Data_Source"
+  } ],
+  "sourceBranch" : "dev1"
+}

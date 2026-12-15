@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000SFThVAAX",
+ "components": [
+  {
+   "type": "Profile",
+   "fullName": "Admin",
+   "lastModifiedDate": "2026-12-10T01:44:13.000Z",
+   "files": [
+    "profiles/Admin.profile-meta.xml"
+   ]
+  }
+ ]
+}

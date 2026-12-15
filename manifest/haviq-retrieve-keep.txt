@@ -1,0 +1,3 @@
+force-app/main/default/assignmentRules
+force-app/main/default/escalationRules
+force-app/main/default/matchingRules

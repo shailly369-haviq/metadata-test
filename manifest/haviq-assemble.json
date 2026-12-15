@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/approvalProcesses/Opportunity.Dec15_Approval_Process.approvalProcess-meta.xml",
+    "label" : "ApprovalProcess:Opportunity.Dec15_Approval_Process"
+  } ],
+  "sourceBranch" : "dev1"
+}

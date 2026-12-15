@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/assignmentRules/Case.assignmentRules-meta.xml",
+    "label" : "AssignmentRules:Case"
+  } ],
+  "sourceBranch" : "dev1"
+}

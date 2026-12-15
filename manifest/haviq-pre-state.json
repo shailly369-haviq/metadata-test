@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000SFTETAA5",
+ "components": [
+  {
+   "type": "CustomLabels",
+   "fullName": "CustomLabels",
+   "lastModifiedDate": "2026-12-15T13:16:13.491Z",
+   "files": [
+    "labels/CustomLabels.labels-meta.xml"
+   ]
+  }
+ ]
+}

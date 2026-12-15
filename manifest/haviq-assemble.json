@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/labels/CustomLabels.labels-meta.xml",
+    "label" : "CustomLabels:CustomLabels"
+  } ],
+  "sourceBranch" : "dev1"
+}

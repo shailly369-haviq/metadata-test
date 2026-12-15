@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000SFeBVAA1",
+ "components": [
+  {
+   "type": "EscalationRules",
+   "fullName": "Case",
+   "lastModifiedDate": "2026-12-15T14:07:42.256Z",
+   "files": [
+    "escalationRules/Case.escalationRules-meta.xml"
+   ]
+  }
+ ]
+}

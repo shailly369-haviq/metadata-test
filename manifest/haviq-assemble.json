@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/connectedApps/Dec09_Connected_App.connectedApp-meta.xml",
+    "label" : "ConnectedApp:Dec09_Connected_App"
+  } ],
+  "sourceBranch" : "dev1"
+}

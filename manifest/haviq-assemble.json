@@ -1,0 +1,19 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec21_HighRiskAIFeatureTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec21_HighRiskAIFeatureTest.cls",
+    "label" : "ApexClass:Dec21_HighRiskAIFeatureTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/triggers/Dec09_ContactTrigger.trigger-meta.xml" ],
+    "primary" : "force-app/main/default/triggers/Dec09_ContactTrigger.trigger",
+    "label" : "ApexTrigger:Dec09_ContactTrigger"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/pages/Dec09_HelloPage.page-meta.xml" ],
+    "primary" : "force-app/main/default/pages/Dec09_HelloPage.page",
+    "label" : "ApexPage:Dec09_HelloPage"
+  } ],
+  "sourceBranch" : "dev1"
+}

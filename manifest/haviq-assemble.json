@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ "force-app/main/default/classes/Dec09_ContactTriggerTest.cls-meta.xml" ],
-    "primary" : "force-app/main/default/classes/Dec09_ContactTriggerTest.cls",
-    "label" : "ApexClass:Dec09_ContactTriggerTest"
-  } ],
-  "sourceBranch" : "dev1"
-}

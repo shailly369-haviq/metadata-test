@@ -1,0 +1,14 @@
+{
+ "deployment": "a06fj00000SYvIHAA1",
+ "components": [
+  {
+   "type": "ApexClass",
+   "fullName": "Dec09_ContactTriggerTest",
+   "lastModifiedDate": "2026-12-10T01:44:11.000Z",
+   "files": [
+    "classes/Dec09_ContactTriggerTest.cls",
+    "classes/Dec09_ContactTriggerTest.cls-meta.xml"
+   ]
+  }
+ ]
+}

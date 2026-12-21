@@ -1,0 +1,14 @@
+{
+ "deployment": "a06fj00000SYzCDAA1",
+ "components": [
+  {
+   "type": "ApexClass",
+   "fullName": "Dec21_HighRiskAIFeatureTest",
+   "lastModifiedDate": "2026-12-21T04:35:37.000Z",
+   "files": [
+    "classes/Dec21_HighRiskAIFeatureTest.cls",
+    "classes/Dec21_HighRiskAIFeatureTest.cls-meta.xml"
+   ]
+  }
+ ]
+}

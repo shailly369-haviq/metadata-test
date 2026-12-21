@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ ],
-    "required" : [ "force-app/main/default/classes/Dec21_HighRiskAIFeatureTest.cls-meta.xml" ],
-    "primary" : "force-app/main/default/classes/Dec21_HighRiskAIFeatureTest.cls",
-    "label" : "ApexClass:Dec21_HighRiskAIFeatureTest"
-  } ],
-  "sourceBranch" : "dev1"
-}

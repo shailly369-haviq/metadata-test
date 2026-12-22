@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec22_LowCoverageTest.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec22_LowCoverageTest.cls",
+    "label" : "ApexClass:Dec22_LowCoverageTest"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ "force-app/main/default/classes/Dec22_CoverageTestTarget.cls-meta.xml" ],
+    "primary" : "force-app/main/default/classes/Dec22_CoverageTestTarget.cls",
+    "label" : "ApexClass:Dec22_CoverageTestTarget"
+  } ],
+  "sourceBranch" : "dev1"
+}

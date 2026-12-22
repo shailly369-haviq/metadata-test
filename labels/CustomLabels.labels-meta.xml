@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Bulk_Deployment_Status</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Bulk Deployment Status</shortDescription>
+        <value>Batch 1 deployment test successful</value>
+    </labels>
+    <labels>
+        <fullName>Dec08_Confirm_Save</fullName>
+        <categories>Dec08</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Save confirmation</shortDescription>
+        <value>Changes saved successfully.</value>
+    </labels>
+    <labels>
+        <fullName>Dec08_Error_Generic</fullName>
+        <categories>Dec08</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Generic error message</shortDescription>
+        <value>Something went wrong. Please try again.</value>
+    </labels>
+    <labels>
+        <fullName>Dec08_Welcome</fullName>
+        <categories>Dec08</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Welcome message</shortDescription>
+        <value>Welcome to the Dec-08 demo</value>
+    </labels>
+    <labels>
+        <fullName>Dec09_Greeting</fullName>
+        <categories>Dec09</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dec09 Greeting</shortDescription>
+        <value>Hello from Dec-09</value>
+    </labels>
+    <labels>
+        <fullName>Dec15_Test_Label</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dec15 Test Label</shortDescription>
+        <value>Dec15 metadata retrieval and deployment test successful.</value>
+    </labels>
+    <labels>
+        <fullName>HAVIQ_Sample_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HAVIQ Sample Label</shortDescription>
+        <value>HAV-IQ QA Test Label Value</value>
+    </labels>
+</CustomLabels>

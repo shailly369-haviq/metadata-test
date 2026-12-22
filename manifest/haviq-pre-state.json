@@ -1,0 +1,69 @@
+{
+ "deployment": "a06fj00000ScQ7pAAF",
+ "components": [
+  {
+   "type": "ValidationRule",
+   "fullName": "Account.Dec09_Website_Https",
+   "lastModifiedDate": null,
+   "files": [
+    "objects/Account/validationRules/Dec09_Website_Https.validationRule-meta.xml"
+   ]
+  },
+  {
+   "type": "CustomObject",
+   "fullName": "Account",
+   "lastModifiedDate": "2026-12-22T05:13:18.965Z",
+   "files": [
+    "objects/Account/Account.object-meta.xml"
+   ]
+  },
+  {
+   "type": "FlexiPage",
+   "fullName": "Dec09_App_Page",
+   "lastModifiedDate": "2026-12-11T05:09:05.000Z",
+   "files": [
+    "flexipages/Dec09_App_Page.flexipage-meta.xml"
+   ]
+  },
+  {
+   "type": "CustomTab",
+   "fullName": "Dec09_Demo__c",
+   "lastModifiedDate": "2026-12-11T05:09:06.000Z",
+   "files": [
+    "tabs/Dec09_Demo__c.tab-meta.xml"
+   ]
+  },
+  {
+   "type": "Workflow",
+   "fullName": "Account",
+   "lastModifiedDate": "2026-12-22T05:13:21.358Z",
+   "files": [
+    "workflows/Account.workflow-meta.xml"
+   ]
+  },
+  {
+   "type": "Profile",
+   "fullName": "Dec09_Test_Profile",
+   "lastModifiedDate": "2026-12-10T01:44:13.000Z",
+   "files": [
+    "profiles/Dec09_Test_Profile.profile-meta.xml"
+   ]
+  },
+  {
+   "type": "PermissionSet",
+   "fullName": "Dec09_Demo_PermSet",
+   "lastModifiedDate": "2026-12-11T05:09:08.000Z",
+   "files": [
+    "permissionsets/Dec09_Demo_PermSet.permissionset-meta.xml"
+   ]
+  },
+  {
+   "type": "CustomLabels",
+   "fullName": "CustomLabels",
+   "lastModifiedDate": "2026-12-22T05:13:18.768Z",
+   "files": [
+    "labels/CustomLabels.labels-meta.xml"
+   ]
+  }
+ ]
+}

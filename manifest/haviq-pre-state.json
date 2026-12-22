@@ -1,0 +1,37 @@
+{
+ "deployment": "a06fj00000ScNjRAAV",
+ "components": [
+  {
+   "type": "CustomField",
+   "fullName": "Dec09_Config__mdt.Value__c",
+   "lastModifiedDate": null,
+   "files": [
+    "objects/Dec09_Config__mdt/fields/Value__c.field-meta.xml"
+   ]
+  },
+  {
+   "type": "CustomObject",
+   "fullName": "Dec09_Config__mdt",
+   "lastModifiedDate": "2026-12-10T01:44:04.000Z",
+   "files": [
+    "objects/Dec09_Config__mdt/Dec09_Config__mdt.object-meta.xml"
+   ]
+  },
+  {
+   "type": "Layout",
+   "fullName": "Account-Dec15_Test_Layout",
+   "lastModifiedDate": "2026-12-15T13:45:18.000Z",
+   "files": [
+    "layouts/Account-Dec15_Test_Layout.layout-meta.xml"
+   ]
+  },
+  {
+   "type": "CustomMetadata",
+   "fullName": "Dec09_Config.Default",
+   "lastModifiedDate": "2026-12-11T05:09:06.000Z",
+   "files": [
+    "customMetadata/Dec09_Config.Default.md-meta.xml"
+   ]
+  }
+ ]
+}

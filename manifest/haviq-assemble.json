@@ -1,0 +1,49 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/flexipages/Dec09_App_Page.flexipage-meta.xml",
+    "label" : "FlexiPage:Dec09_App_Page"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/tabs/Dec09_Demo__c.tab-meta.xml",
+    "label" : "CustomTab:Dec09_Demo__c"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/permissionsets/Dec09_Demo_PermSet.permissionset-meta.xml",
+    "label" : "PermissionSet:Dec09_Demo_PermSet"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/profiles/Dec09_Test_Profile.profile-meta.xml",
+    "label" : "Profile:Dec09_Test_Profile"
+  }, {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/objects/Account/validationRules/Dec09_Website_Https.validationRule-meta.xml",
+    "label" : "ValidationRule:Account.Dec09_Website_Https"
+  }, {
+    "inline" : {
+      "member" : "Dec09_On_Rating_Change",
+      "element" : "rules",
+      "root" : "Workflow"
+    },
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/workflows/Account.workflow-meta.xml",
+    "label" : "WorkflowRule:Account.Dec09_On_Rating_Change"
+  }, {
+    "inline" : {
+      "member" : "Dec15_Test_Label",
+      "element" : "labels",
+      "root" : "CustomLabels"
+    },
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/labels/CustomLabels.labels-meta.xml",
+    "label" : "CustomLabel:Dec15_Test_Label"
+  } ],
+  "sourceBranch" : "dev1"
+}

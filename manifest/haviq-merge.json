@@ -1,7 +1,0 @@
-{
-  "commitMessage" : "Deploy: dev1 → QA [haviq] [haviq-dep:a06fj00000ScQ7pAAF]",
-  "decisions" : { },
-  "rules" : [ ],
-  "targetBranch" : "qa",
-  "workItemBranch" : "feature/batch03"
-}

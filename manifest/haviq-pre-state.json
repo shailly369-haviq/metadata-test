@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000ScHcPAAV",
+ "components": [
+  {
+   "type": "Workflow",
+   "fullName": "Account",
+   "lastModifiedDate": "2026-12-22T04:08:36.721Z",
+   "files": [
+    "workflows/Account.workflow-meta.xml"
+   ]
+  }
+ ]
+}

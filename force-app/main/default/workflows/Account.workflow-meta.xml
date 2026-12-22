@@ -15,7 +15,7 @@
         <fullName>Dec09_Set_Description</fullName>
         <description>Dec-09 demo workflow field update</description>
         <field>Description</field>
-        <formula>&quot;Updated by Dec-09 workflow on &quot; &amp; TEXT(TODAY())</formula>
+        <formula>"Updated by Dec-09 workflow on " &amp; TEXT(TODAY())</formula>
         <name>Dec09 Set Description</name>
         <notifyAssignee>false</notifyAssignee>
         <operation>Formula</operation>

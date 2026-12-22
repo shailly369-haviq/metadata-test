@@ -1,0 +1,4 @@
+force-app/main/default/customMetadata
+force-app/main/default/layouts
+force-app/main/default/objects/Dec09_Config__mdt/fields
+force-app/main/default/objects/Dec15_Test_Event_Channel__e

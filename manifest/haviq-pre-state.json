@@ -1,0 +1,27 @@
+{
+ "deployment": "a06fj00000Sg1NlAAJ",
+ "components": [
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "dec09HelloLwc",
+   "lastModifiedDate": null,
+   "files": [
+    "lwc/dec09HelloLwc/dec09HelloLwc.html",
+    "lwc/dec09HelloLwc/dec09HelloLwc.js",
+    "lwc/dec09HelloLwc/dec09HelloLwc.js-meta.xml"
+   ]
+  },
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "dec09HelloLwc/dec09HelloLwc.js",
+   "lastModifiedDate": "2026-12-19T05:12:40.000Z",
+   "files": []
+  },
+  {
+   "type": "LightningComponentBundle",
+   "fullName": "dec09HelloLwc/dec09HelloLwc.html",
+   "lastModifiedDate": "2026-12-19T05:12:40.000Z",
+   "files": []
+  }
+ ]
+}

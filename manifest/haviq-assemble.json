@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/layouts/Account-Dec15_Test_Layout.layout-meta.xml",
+    "label" : "Layout:Account-Dec15_Test_Layout"
+  } ],
+  "sourceBranch" : "dev1"
+}

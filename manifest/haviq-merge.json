@@ -1,0 +1,7 @@
+{
+  "commitMessage" : "Deploy: dev1 → QA [haviq] [haviq-dep:a06fj00000Sft5FAAR]",
+  "decisions" : { },
+  "rules" : [ ],
+  "targetBranch" : "qa",
+  "workItemBranch" : "feature/shuffle-layout"
+}

@@ -1,0 +1,13 @@
+{
+ "deployment": "a06fj00000Sfr8IAAR",
+ "components": [
+  {
+   "type": "Layout",
+   "fullName": "Account-Dec15_Test_Layout",
+   "lastModifiedDate": "2026-12-15T13:45:18.000Z",
+   "files": [
+    "layouts/Account-Dec15_Test_Layout.layout-meta.xml"
+   ]
+  }
+ ]
+}

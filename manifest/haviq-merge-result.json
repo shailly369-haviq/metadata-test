@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "files": 2,
+  "bothChanged": 2,
+  "policyResolved": 0,
+  "decided": 0,
+  "conflicts": 1
+ },
+ "policy": [],
+ "conflicts": [
+  {
+   "path": "force-app/main/default/layouts/Account-Dec15_Test_Layout.layout-meta.xml",
+   "type": "Layout",
+   "kind": "add/add",
+   "engine": "git",
+   "entries": [],
+   "base": null,
+   "source": "96f9fd3e9f4d6d2609ec9dda7b797d8b942bd1d0",
+   "target": "3f6b7e85e98429fb95cedd372170dce267c1d036",
+   "binary": false,
+   "sizes": {
+    "base": null,
+    "source": 15891,
+    "target": 16059
+   },
+   "sourceChange": {
+    "author": "HAV-IQ CI",
+    "date": "2026-12-23T05:00:51Z",
+    "subject": "Deploy: dev1 \u2192 QA [haviq] [haviq-dep:a06fj00000Sft5FAAR]"
+   },
+   "targetChange": {
+    "author": "HAV-IQ CI",
+    "date": "2026-12-15T13:41:45Z",
+    "subject": "Deploy: dev1 \u2192 QA [haviq] [haviq-dep:a06fj00000SFWvWAAX]"
+   }
+  }
+ ],
+ "workItemBranch": "feature/shuffle-layout",
+ "targetHead": "78195add1551a722a32c4c5c8072b8cd9e0a8a74",
+ "sourceHead": "2c6a3588d20d68ddcc66baf431ec99c92278af00"
+}

@@ -1,9 +1,0 @@
-{
-  "components" : [ {
-    "prefixes" : [ "force-app/main/default/lwc/highRiskViewerDemo/" ],
-    "required" : [ ],
-    "primary" : "force-app/main/default/lwc/highRiskViewerDemo/highRiskViewerDemo.js",
-    "label" : "LightningComponentBundle:highRiskViewerDemo"
-  } ],
-  "sourceBranch" : "dev1"
-}
